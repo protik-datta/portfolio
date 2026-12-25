@@ -1,3 +1,6 @@
 {
-  "installCommand": "npm ci && npm ci --prefix ../client"
+  "installCommand": "npm ci && npm ci --prefix ../client",
+  "redirects": [
+    { "source": "/", "destination": "/admin", "permanent": false }
+  ]
 }

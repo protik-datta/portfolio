@@ -37,6 +37,9 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        {content.seo.googleVerification && (
+          <meta name="google-site-verification" content={content.seo.googleVerification} />
+        )}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-screen overflow-x-hidden bg-background text-foreground">

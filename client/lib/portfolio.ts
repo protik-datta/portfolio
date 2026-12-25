@@ -79,17 +79,7 @@ async function loadPortfolio(): Promise<{
     }
   }
 
-  const { seo } = fallbackPortfolio;
-  return {
-    content: {
-      ...fallbackPortfolio,
-      seo: {
-        ...seo,
-        googleVerification:
-          process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION ?? seo.googleVerification,
-      },
-    },
-  };
+  return { content: fallbackPortfolio };
 }
 
 async function siteOrigin() {
@@ -169,6 +159,10 @@ export const getPortfolio = cache(async () => {
       seo: {
         ...defaults.seo,
         ...content.seo,
+        googleVerification:
+          process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION?.trim() ||
+          content.seo.googleVerification?.trim() ||
+          defaults.seo.googleVerification,
       },
     },
   };

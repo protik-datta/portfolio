@@ -59,9 +59,6 @@ export function buildMetadata({ site, seo }: Portfolio): Metadata {
       description: seo.twitterDescription || site.description,
       images: [image],
     },
-    verification: seo.googleVerification
-      ? { google: seo.googleVerification }
-      : undefined,
   };
 }
 

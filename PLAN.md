@@ -45,6 +45,7 @@ A cinematic, typography-led portfolio. One continuous fine line connects every c
 ## Project flow and public links
 - [x] All six project stories keep their step text in the server HTML. Checked forward and reverse scrolling, fades and reduced-motion lists in Chrome at 360 and 1440px. BytePress also passed scroll stops at both animation boundaries.
 - [x] Verified social placeholders are hidden and canonical, Open Graph, sitemap and robots URLs use `NEXT_PUBLIC_SITE_URL` with both saved data and a local API fixture. Set the public origin in the deployment environment before building.
+- [x] Apply `NEXT_PUBLIC_GOOGLE_VERIFICATION` to API and fallback content and render the verification tag in the initial HTML head.
 - [x] Production build passed. Lint reported zero errors and three existing admin navigation warnings.
 
 ## GitHub checks
@@ -91,4 +92,5 @@ A cinematic, typography-led portfolio. One continuous fine line connects every c
 - [x] Validated image uploads with temporary storage. The admin published the returned image URL and Chrome loaded it on the public story. Restored the seed and removed the temporary database.
 - [x] Both frontend builds and lint passed. Chrome found no unexpected console errors or admin overflow at 360, 768, 1440, or 1920px.
 - [x] Verified the standalone admin redirect, HTTPS session and origin checks, a persisted save, upload size limits, and logout against a disposable local MongoDB instance. Both clean frontend builds and the server dependency audit passed.
+- [ ] Deploy the Vercel root redirect and verify `/` returns a 307 to `/admin`. The current live `/admin` and `/admin/login` routes return 200.
 - [ ] Verify against deployment MongoDB and Cloudinary and rotate any active credentials previously committed in the example.
