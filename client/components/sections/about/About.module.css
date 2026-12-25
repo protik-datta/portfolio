@@ -1,0 +1,227 @@
+.about {
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --ink: hsl(var(--accent));
+  --paper: color-mix(in srgb, hsl(var(--background)), hsl(var(--card)) 60%);
+  --icon-size: 3.5rem;
+  scroll-margin-top: 4rem;
+  padding: 0 var(--gutter) clamp(4rem, 9vw, 8rem);
+  overflow-wrap: anywhere;
+  text-align: center;
+  background:
+    radial-gradient(
+      ellipse 45% 30% at 50% 0%,
+      hsl(var(--accent) / 0.09),
+      transparent
+    ),
+    linear-gradient(
+      transparent,
+      var(--paper) 25%,
+      var(--paper) 80%,
+      transparent
+    );
+}
+
+:global(.dark) .about {
+  --paper: color-mix(in srgb, hsl(var(--background)) 44%, var(--portfolio-paper-base, #000000));
+}
+
+.signature {
+  display: block;
+  height: clamp(5rem, 12svh, 7rem);
+  margin: 0 auto 1rem;
+  color: var(--ink);
+  transform-origin: top;
+}
+
+.content {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.intro h2 {
+  max-width: 26ch;
+  margin-inline: auto;
+  font-size: clamp(2rem, 4.6vw, 4rem);
+  font-weight: 650;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.intro h2 > span:first-child {
+  display: block;
+  margin-bottom: 1rem;
+  font: 500 0.8125rem/1.4 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.compound {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.about p {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+.intro p {
+  max-width: 42rem;
+  margin: 1.5rem auto 0;
+  font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+}
+
+.highlights {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  margin-block: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 3.5rem);
+}
+
+.highlights li {
+  position: relative;
+  padding-inline: clamp(0.75rem, 2vw, 2rem);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  margin: 0 auto 1.25rem;
+  color: var(--ink);
+  border: 1px solid hsl(var(--accent) / 0.36);
+  border-radius: 50%;
+  background: hsl(var(--accent) / 0.07);
+  box-shadow: 0 0 32px hsl(var(--accent) / 0.1);
+}
+
+/* Connect icon edges in the space reserved above (or beside) the copy. */
+.highlights li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--icon-size) / 2);
+  left: calc(50% + var(--icon-size) / 2);
+  width: calc(100% - var(--icon-size));
+  height: 1px;
+  background: hsl(var(--accent) / 0.36);
+}
+
+.highlights h3 {
+  margin-bottom: 0.625rem;
+  font-size: clamp(1.125rem, 1.65vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.actions,
+.actions a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.actions {
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  font-size: 0.9375rem;
+  font-weight: 550;
+  letter-spacing: -0.012em;
+}
+
+.actions a {
+  min-height: 2.75rem;
+  gap: 0.5rem;
+}
+
+.actions a:first-child {
+  color: var(--ink);
+}
+.actions a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+@media (width < 48rem) {
+  .about {
+    --icon-size: 2.75rem;
+  }
+
+  .highlights {
+    grid-auto-flow: row;
+    max-width: 30rem;
+    margin-inline: auto;
+    text-align: left;
+  }
+
+  .highlights li {
+    display: grid;
+    grid-template-columns: var(--icon-size) minmax(0, 1fr);
+    gap: 1rem;
+    padding-inline: 0;
+  }
+
+  .highlights li:not(:last-child) {
+    padding-bottom: 2rem;
+  }
+
+  .highlights li:not(:last-child)::after {
+    top: var(--icon-size);
+    left: calc(var(--icon-size) / 2);
+    width: 1px;
+    height: calc(100% - var(--icon-size));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .signature,
+    .intro,
+    .highlights li,
+    .actions {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 18%;
+    }
+
+    .signature {
+      animation-name: descend;
+    }
+    .actions {
+      animation-range: entry 0% cover 10%;
+    }
+
+    @media (width >= 48rem) {
+      .highlights li:nth-child(2) {
+        animation-range: cover 4% cover 22%;
+      }
+      .highlights li:nth-child(3) {
+        animation-range: cover 8% cover 26%;
+      }
+      .highlights li:nth-child(4) {
+        animation-range: cover 12% cover 30%;
+      }
+    }
+  }
+}
+
+@keyframes descend {
+  from {
+    transform: scaleY(0.15);
+    opacity: 0;
+  }
+}
+
+@keyframes reveal {
+  from {
+    transform: translateY(0.75rem);
+    opacity: 0;
+  }
+}

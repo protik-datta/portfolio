@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Protik Datta — Monogram studies</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: 224 23% 13%;
+      --foreground: 210 40% 96%;
+      --accent: 217 100% 68%;
+      --border: 222 22% 23%;
+      --muted-foreground: 217 19% 67%;
+      --paper: color-mix(in srgb, hsl(var(--background)) 44%, black);
+      --blue: hsl(var(--accent));
+      --muted: hsl(var(--muted-foreground));
+      --rule: 1px solid hsl(var(--border));
+      --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: hsl(var(--background));
+      color: hsl(var(--foreground));
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    main { width: min(90%, 1440px); margin: auto; padding: clamp(32px, 5vw, 80px) 0 }
+    svg { display: block; fill: none }
+    .library { position: absolute; width: 0; height: 0; overflow: hidden }
+    header, h2, .sizes, .sizes span, fieldset { display: flex; align-items: center }
+    header { gap: 4%; margin-bottom: clamp(32px, 4vw, 64px) }
+    p, h1, h2, figure, fieldset { margin: 0 }
+    p, .number, figcaption, .sizes { font: 500 11px/1.4 var(--mono) }
+    p, figcaption { text-transform: uppercase; letter-spacing: .1em }
+    p { color: var(--blue); margin-bottom: 8px }
+    h1 {
+      font-size: clamp(44px, 4.75vw, 76px);
+      line-height: 1.06;
+      letter-spacing: -.062em;
+      font-weight: 650;
+    }
+    .signature { flex: 1; width: 0; height: 64px; stroke: var(--blue) }
+    fieldset { border: var(--rule); border-radius: 30px; padding: 4px; gap: 2px }
+    label { position: relative; cursor: pointer }
+    input, legend {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+    }
+    label span {
+      display: block;
+      border-radius: 24px;
+      padding: 11px clamp(14px, 1.4vw, 22px);
+      font-size: 14px;
+      font-weight: 550;
+      color: var(--muted);
+      text-align: center;
+    }
+    label:hover span { color: inherit }
+    input:checked + span { background: var(--blue); color: var(--paper) }
+    input:focus-visible + span { outline: 2px solid white; outline-offset: 2px }
+    .studies {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(16px, 2vw, 36px);
+    }
+    h2 {
+      border-top: var(--rule);
+      padding: 18px 0;
+      font-size: clamp(21px, 1.75vw, 28px);
+      letter-spacing: -.035em;
+      font-weight: 550;
+      gap: 14px;
+    }
+    .number { color: var(--blue); letter-spacing: .06em }
+    .proofs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 4px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figure {
+      position: relative;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1 / 1.04;
+      background: var(--paper);
+      --ink: var(--blue);
+    }
+    .light {
+      --ink: hsl(217 91% 52%);
+      background: color-mix(in srgb, hsl(216 33% 97%), white 60%);
+      color: hsl(222 36% 12%);
+    }
+    .mono { background: #000; color: white; --ink: currentColor }
+    .grid { background: hsl(224 23% 16%) }
+    figure svg { width: 60%; margin-bottom: 12%; stroke-width: 3.5 }
+    .grid svg { width: 66%; margin-bottom: 16%; stroke-width: 2.8 }
+    figcaption {
+      position: absolute;
+      bottom: 8%;
+      font-size: clamp(9px, .72vw, 11px);
+      color: var(--muted);
+    }
+    .light figcaption { color: hsl(218 16% 40%) }
+    .mono figcaption { color: #bbb }
+    main:has(#dark:checked) .dark,
+    main:has(#light:checked) .light,
+    main:has(#mono:checked) .mono,
+    main:has(#grid:checked) .grid {
+      order: -1;
+      grid-column: 1 / -1;
+      aspect-ratio: 1.42;
+      & svg { width: 44%; margin: 0; stroke-width: 2.8 }
+      &.grid svg { width: 58% }
+      & figcaption { bottom: 14px; left: 16px }
+    }
+    .sizes {
+      justify-content: space-evenly;
+      padding: 20px 0;
+      color: var(--muted);
+      border-bottom: var(--rule);
+    }
+    .sizes span { gap: 10px }
+    .sizes svg { color: hsl(var(--foreground)); --ink: var(--blue) }
+    .sizes svg[width="16"] { stroke-width: 5 }
+    .sizes svg[width="24"] { stroke-width: 4 }
+    .sizes svg[width="32"] { stroke-width: 3.5 }
+    main:has(#light:checked) .sizes {
+      background: hsl(216 33% 97%);
+      color: hsl(218 16% 40%);
+      & svg { --ink: hsl(217 91% 52%); color: hsl(222 36% 12%) }
+    }
+    main:has(#mono:checked) .sizes svg { --ink: currentColor; color: white }
+    @media (max-width: 980px) {
+      main { width: 94% }
+      .sizes span { gap: 5px }
+      .sizes { justify-content: space-around }
+      figcaption { bottom: 5%; font-size: 9px }
+    }
+    @media (max-width: 740px) {
+      main { width: min(90%, 480px) }
+      header { flex-wrap: wrap; row-gap: 24px }
+      .signature { height: 40px }
+      fieldset { width: 100%; min-width: 0 }
+      label { flex: 1 }
+      label span { padding-inline: 0 }
+      .studies { grid-template-columns: 1fr; gap: 30px }
+      .sizes { justify-content: space-evenly }
+      .sizes span { gap: 10px }
+      figcaption { bottom: 7% }
+    }
+  </style>
+</head>
+<body>
+  <!-- Each drawing uses the same 64-unit square. Stroke weight is inherited
+       from the proof so the small sizes can be optically reinforced. -->
+  <svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <g id="fold" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M10 54V10H26A11 11 0 0 1 26 32H10"/>
+        <path stroke="var(--ink)" d="M26 32H42A11 11 0 0 1 42 54H26Z"/>
+      </g>
+
+      <!-- Offset the inner bowl to the right and above the outer centre. -->
+      <g id="inset" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M10 56V8H30A24 24 0 0 1 30 56H22"/>
+        <path stroke="var(--ink)" d="M22 56V20H33A9 9 0 0 1 33 38H22"/>
+      </g>
+
+      <!-- The two diagonals are internal common tangents of the R11 circles. -->
+      <g id="loop" stroke="currentColor" stroke-linecap="round">
+        <path d="M6 54V32M32 32L25.067 24.521A11 11 0 1 0 25.067 39.479L32 32"/>
+        <path stroke="var(--ink)" d="M58 10V32M32 32L38.933 24.521A11 11 0 1 1 38.933 39.479L32 32"/>
+      </g>
+
+      <pattern id="units" width="4" height="4" patternUnits="userSpaceOnUse">
+        <path d="M0 4V0H4" stroke="currentColor" stroke-width=".25" opacity=".28"/>
+      </pattern>
+      <g id="square">
+        <rect width="64" height="64" fill="url(#units)"/>
+        <path d="M32 0V64M0 32H64" stroke="currentColor" stroke-width=".25" opacity=".5"/>
+      </g>
+      <g id="fold-guides" stroke="var(--blue)" stroke-width=".32" opacity=".85">
+        <path d="M0 10H64M0 54H64M10 0V64M26 0V64M42 0V64M53 0V64M0 21H64M0 43H64"/>
+        <circle cx="26" cy="21" r="11"/>
+        <circle cx="42" cy="43" r="11"/>
+      </g>
+      <g id="inset-guides" stroke="var(--blue)" stroke-width=".32" opacity=".85">
+        <path d="M0 8H64M0 56H64M10 0V64M22 0V64M30 0V64M54 0V64M0 20H64M0 38H64M0 29H64M33 15V43"/>
+        <circle cx="30" cy="32" r="24"/>
+        <circle cx="33" cy="29" r="9"/>
+      </g>
+      <g id="loop-guides" stroke="var(--blue)" stroke-width=".32" opacity=".85">
+        <path d="M0 21H64M0 43H64M6 0V64M58 0V64M17 0V64M47 0V64M4 1.8L60 62.2M4 62.2L60 1.8"/>
+        <circle cx="17" cy="32" r="11"/>
+        <circle cx="47" cy="32" r="11"/>
+      </g>
+    </defs>
+  </svg>
+
+  <main>
+    <header>
+      <div>
+        <p>Monogram studies</p>
+        <h1>Protik Datta</h1>
+      </div>
+      <svg class="signature" viewBox="0 0 480 64" preserveAspectRatio="none" aria-hidden="true">
+        <path vector-effect="non-scaling-stroke" stroke-width="1.5"
+          d="M0 43C98 43 160 49 214 31C268 13 262 -7 237 12C212 31 192 65 218 56C244 47 254 28 311 28S425 37 480 34"/>
+      </svg>
+      <fieldset>
+        <legend>Enlarge a version across all three studies</legend>
+        <label><input type="radio" name="view" id="dark" checked><span>Dark</span></label>
+        <label><input type="radio" name="view" id="light"><span>Light</span></label>
+        <label><input type="radio" name="view" id="mono"><span>Mono</span></label>
+        <label><input type="radio" name="view" id="grid"><span>Grid</span></label>
+      </fieldset>
+    </header>
+
+    <div class="studies">
+      <section>
+        <h2><span class="number">01</span>Fold</h2>
+        <div class="proofs">
+          <figure class="dark">
+            <svg viewBox="0 0 64 64"><use href="#fold"/></svg>
+            <figcaption>Dark</figcaption>
+          </figure>
+          <figure class="light">
+            <svg viewBox="0 0 64 64"><use href="#fold"/></svg>
+            <figcaption>Light</figcaption>
+          </figure>
+          <figure class="mono">
+            <svg viewBox="0 0 64 64"><use href="#fold"/></svg>
+            <figcaption>One colour</figcaption>
+          </figure>
+          <figure class="grid">
+            <svg viewBox="0 0 64 64"><use href="#square"/><use href="#fold-guides"/><use href="#fold"/></svg>
+            <figcaption>Grid</figcaption>
+          </figure>
+        </div>
+        <div class="sizes">
+          <span><svg width="16" height="16" viewBox="0 0 64 64"><use href="#fold"/></svg>16px</span>
+          <span><svg width="24" height="24" viewBox="0 0 64 64"><use href="#fold"/></svg>24px</span>
+          <span><svg width="32" height="32" viewBox="0 0 64 64"><use href="#fold"/></svg>32px</span>
+        </div>
+      </section>
+      <section>
+        <h2><span class="number">02</span>Inset</h2>
+        <div class="proofs">
+          <figure class="dark">
+            <svg viewBox="0 0 64 64"><use href="#inset"/></svg>
+            <figcaption>Dark</figcaption>
+          </figure>
+          <figure class="light">
+            <svg viewBox="0 0 64 64"><use href="#inset"/></svg>
+            <figcaption>Light</figcaption>
+          </figure>
+          <figure class="mono">
+            <svg viewBox="0 0 64 64"><use href="#inset"/></svg>
+            <figcaption>One colour</figcaption>
+          </figure>
+          <figure class="grid">
+            <svg viewBox="0 0 64 64"><use href="#square"/><use href="#inset-guides"/><use href="#inset"/></svg>
+            <figcaption>Grid</figcaption>
+          </figure>
+        </div>
+        <div class="sizes">
+          <span><svg width="16" height="16" viewBox="0 0 64 64"><use href="#inset"/></svg>16px</span>
+          <span><svg width="24" height="24" viewBox="0 0 64 64"><use href="#inset"/></svg>24px</span>
+          <span><svg width="32" height="32" viewBox="0 0 64 64"><use href="#inset"/></svg>32px</span>
+        </div>
+      </section>
+      <section>
+        <h2><span class="number">03</span>Loop</h2>
+        <div class="proofs">
+          <figure class="dark">
+            <svg viewBox="0 0 64 64"><use href="#loop"/></svg>
+            <figcaption>Dark</figcaption>
+          </figure>
+          <figure class="light">
+            <svg viewBox="0 0 64 64"><use href="#loop"/></svg>
+            <figcaption>Light</figcaption>
+          </figure>
+          <figure class="mono">
+            <svg viewBox="0 0 64 64"><use href="#loop"/></svg>
+            <figcaption>One colour</figcaption>
+          </figure>
+          <figure class="grid">
+            <svg viewBox="0 0 64 64"><use href="#square"/><use href="#loop-guides"/><use href="#loop"/></svg>
+            <figcaption>Grid</figcaption>
+          </figure>
+        </div>
+        <div class="sizes">
+          <span><svg width="16" height="16" viewBox="0 0 64 64"><use href="#loop"/></svg>16px</span>
+          <span><svg width="24" height="24" viewBox="0 0 64 64"><use href="#loop"/></svg>24px</span>
+          <span><svg width="32" height="32" viewBox="0 0 64 64"><use href="#loop"/></svg>32px</span>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

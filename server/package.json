@@ -1,0 +1,24 @@
+{
+  "name": "portfolio-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "seed": "node --env-file-if-exists=.env seed.js",
+    "seed:projects": "node --env-file-if-exists=.env seed-projects.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.8.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.2",
+    "helmet": "^8.1.0",
+    "mongodb": "^7.9.0",
+    "sharp": "^0.35.5",
+    "zod": "^4.6.6"
+  }
+}

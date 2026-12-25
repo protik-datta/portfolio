@@ -1,0 +1,311 @@
+.index {
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --ink: hsl(var(--accent));
+  --paper: color-mix(in srgb, hsl(var(--background)), hsl(var(--card)) 60%);
+  --muted: hsl(var(--muted-foreground));
+  --rule: hsl(var(--foreground) / 0.14);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  min-height: 100svh;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+  padding-block: clamp(1.5rem, 4vw, 3rem) 10vh;
+}
+:global(.dark) .index {
+  --paper: color-mix(in srgb, hsl(var(--background)) 44%, var(--portfolio-paper-base, #000000));
+}
+.index > * {
+  width: min(84rem, 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+.home,
+.tools,
+.filters,
+.select,
+.preview span {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.home {
+  min-height: 44px;
+  width: fit-content;
+  font-weight: 500;
+}
+.home svg,
+.index h1 span,
+.tools output,
+.preview span,
+.thread {
+  color: var(--ink);
+}
+.index h1 {
+  width: fit-content;
+  font-weight: 650;
+  font-size: clamp(3rem, 10vw, 9rem);
+  letter-spacing: -0.078em;
+  line-height: 1.06;
+  margin: clamp(2rem, 5vw, 5rem) 0 2rem;
+  view-transition-name: projects-index;
+}
+.tools {
+  justify-content: space-between;
+  border-block: 1px solid var(--rule);
+  padding-block: 0.6rem;
+}
+.filters {
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+.filters button,
+.select {
+  position: relative;
+  min-height: 44px;
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"],
+.filters button:hover,
+.select {
+  color: hsl(var(--foreground));
+}
+.filters button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: var(--ink);
+}
+.select select {
+  appearance: none;
+  padding-right: 1.6rem;
+  min-height: 44px;
+  max-width: min(48vw, 15rem);
+  cursor: pointer;
+  background: var(--paper);
+}
+.select svg {
+  position: absolute;
+  right: 0;
+  pointer-events: none;
+  color: var(--ink);
+}
+.tools output,
+.number {
+  font: 0.8rem var(--font-mono);
+  white-space: nowrap;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 7%;
+  padding-top: 2rem;
+}
+.spine {
+  position: relative;
+  padding-top: 4rem;
+  min-width: 0;
+}
+.thread {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100px;
+  width: 80px;
+}
+.spine::before {
+  content: "";
+  position: absolute;
+  top: 99px;
+  bottom: 0;
+  left: 8.5px;
+  width: 1px;
+  background: linear-gradient(var(--ink) 85%, transparent);
+  transform-origin: top;
+}
+.list {
+  position: relative;
+  --indent: clamp(2.4rem, 4vw, 4rem);
+  padding-left: var(--indent);
+}
+.list li {
+  position: relative;
+}
+.list a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: clamp(0.65rem, 1.6vw, 1.5rem);
+  align-items: center;
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--rule);
+  min-height: 110px;
+}
+.dot {
+  position: absolute;
+  left: calc(9px - var(--indent));
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 0 0 5px var(--paper);
+}
+.list h2,
+.preview strong {
+  font-weight: 550;
+  letter-spacing: -0.052em;
+  font-size: clamp(1.7rem, 3.2vw, 3.1rem);
+  line-height: 1.1;
+}
+.list p,
+.number,
+.preview p {
+  color: var(--muted);
+}
+.list p {
+  font-size: 0.875rem;
+  margin-top: 0.6rem;
+}
+.summary {
+  display: none;
+}
+.preview {
+  position: sticky;
+  top: 5vh;
+  align-self: start;
+  padding-top: 4rem;
+}
+.preview a {
+  display: grid;
+  gap: 1.1rem;
+}
+.preview strong {
+  font-size: clamp(1.7rem, 2.5vw, 2.4rem);
+}
+.preview p {
+  max-width: 52ch;
+  line-height: 1.65;
+}
+.capture {
+  position: relative;
+  height: min(38vh, 28vw);
+  background: hsl(var(--background));
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  overflow: hidden;
+  margin-bottom: 0.65rem;
+}
+.capture img {
+  object-fit: contain;
+}
+.index :is(a, button, select):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+@media (min-width: 900px) {
+  .list a[data-active="true"] :is(.number, svg) {
+    color: var(--ink);
+  }
+  .list a[data-active="true"] .dot {
+    transform: scale(1.4);
+    box-shadow:
+      0 0 0 5px var(--paper),
+      0 0 0 6px var(--ink);
+  }
+  .list a[data-active="true"] > div {
+    transform: translateX(0.4rem);
+  }
+}
+@media (max-width: 899px) {
+  .gallery {
+    display: block;
+    padding-top: 1rem;
+  }
+  .preview,
+  .filters:has(select) button,
+  .thread {
+    display: none;
+  }
+  .summary {
+    display: block;
+  }
+  .spine {
+    padding-top: 0;
+  }
+  .spine::before {
+    top: 0;
+  }
+  .list {
+    --indent: 1.75rem;
+  }
+  .list a {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .number {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  .thread {
+    animation: enter 0.45s var(--ease) both;
+  }
+  .spine::before {
+    animation: unfold 0.95s 0.16s var(--ease) both;
+  }
+  .list li {
+    animation: enter 0.5s calc(var(--order) * 55ms) var(--ease) backwards;
+  }
+  .list[data-moving] li {
+    animation: reorder 0.45s var(--ease) backwards;
+  }
+  .list a > div,
+  .dot {
+    transition: transform 0.32s var(--ease);
+  }
+  .preview a {
+    animation: enter 0.42s var(--ease) backwards;
+  }
+}
+@keyframes unfold {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes reorder {
+  from {
+    opacity: 0.45;
+    transform: translateY(var(--shift));
+  }
+}
+.select span {
+  display: none;
+}
+@media (min-width: 900px) {
+  .select span {
+    display: block;
+    padding-right: 1.6rem;
+  }
+  .select select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    opacity: 0;
+  }
+  .select:focus-within {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+  }
+  .select[data-extra="false"] {
+    display: none;
+  }
+}

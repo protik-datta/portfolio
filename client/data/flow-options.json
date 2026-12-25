@@ -1,0 +1,11 @@
+{
+  "types": {
+    "pipeline": "Pipeline",
+    "file-transform": "File transform",
+    "request-response": "Request-response",
+    "branching": "Branching",
+    "filter-sort": "Filter and sort",
+    "before-after": "Before-after"
+  },
+  "icons": ["arrow", "file", "upload", "download", "server", "database", "code", "branch", "filter", "sort", "search", "image", "check"]
+}

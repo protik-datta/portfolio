@@ -1,0 +1,11 @@
+{
+  "titleStyle": ["monumental", "split", "staggered"],
+  "revealStyle": ["floating", "overlap", "immersive"],
+  "problemStyle": ["statement", "comparison", "editorial"],
+  "featureStyle": ["zoom", "layers", "closeups"],
+  "flowStyle": ["path", "branches", "steps"],
+  "finaleStyle": ["constellation", "credits", "takeover"],
+  "motion": ["glide", "rise", "focus"],
+  "layout": ["wide", "inset", "reverse"],
+  "accent": ["halo", "line", "haze"]
+}

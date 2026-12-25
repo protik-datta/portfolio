@@ -1,0 +1,23 @@
+# dependencies
+**/node_modules
+
+# build output
+**/.next
+**/out
+**/dist
+**/build
+**/coverage
+
+# lock files
+**/package-lock.json
+**/pnpm-lock.yaml
+**/yarn.lock
+
+# env and secrets
+**/.env*
+
+# static and generated assets
+**/public
+**/*.min.js
+**/*.min.css
+**/next-env.d.ts

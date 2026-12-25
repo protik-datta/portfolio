@@ -1,0 +1,126 @@
+.preview {
+  container-type: inline-size;
+  --blue: hsl(var(--accent));
+  overflow-wrap: anywhere;
+}
+.preview > svg {
+  display: block;
+  color: var(--blue);
+  width: min(100%, 40rem);
+  margin: 1rem auto 2rem;
+  background: radial-gradient(
+    ellipse,
+    hsl(var(--accent) / 0.08),
+    transparent 70%
+  );
+}
+.node {
+  fill: hsl(var(--card));
+  stroke: currentColor;
+}
+.preview ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.6rem;
+}
+.preview li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  border-top: 1px solid hsl(var(--foreground) / 0.14);
+  padding-top: 1rem;
+}
+.preview li > svg {
+  color: var(--blue);
+  flex: none;
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+.preview h3 {
+  font-size: clamp(1.1rem, 3cqi, 1.6rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.preview p {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+  color: hsl(var(--muted-foreground));
+}
+.preview samp {
+  display: block;
+  color: var(--blue);
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+}
+.packet,
+.removed {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .preview[data-play] .packet {
+    animation: travel 0.65s var(--delay) ease-in-out;
+  }
+  .preview[data-play] .node,
+  .preview[data-play] li > svg {
+    animation: highlight 0.7s var(--delay) ease-out;
+  }
+  .preview[data-play][data-type="file-transform"] .node {
+    animation-name: flip;
+  }
+  .preview[data-play] .bar {
+    animation: sort 1.15s 0.6s var(--ease, ease-in-out) backwards;
+  }
+  .preview[data-play] .removed {
+    animation: discard 0.6s ease-in both;
+  }
+  .preview[data-play] .wipe {
+    animation: slide 2.3s ease-in-out;
+  }
+}
+@keyframes travel {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(var(--dx), var(--dy));
+  }
+}
+@keyframes highlight {
+  40% {
+    transform: scale(1.16);
+  }
+}
+@keyframes flip {
+  50% {
+    transform: scaleX(0.05);
+    opacity: 0.35;
+  }
+}
+@keyframes sort {
+  from {
+    transform: translateX(var(--offset));
+  }
+  50% {
+    transform: translate(calc(var(--offset) * 0.5), 14px);
+    opacity: 0.4;
+  }
+}
+@keyframes discard {
+  from {
+    opacity: 0.7;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translateX(50%);
+  }
+  70% {
+    transform: translateX(-35%);
+  }
+}

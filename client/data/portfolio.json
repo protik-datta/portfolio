@@ -1,0 +1,1582 @@
+{
+  "site": {
+    "url": "http://localhost:3000",
+    "name": "Protik Datta",
+    "monogram": "PD",
+    "brand": "Protik.dev",
+    "jobTitle": "Full-Stack Software Developer",
+    "title": "Protik Datta | Full-Stack Software Developer Portfolio",
+    "description": "Portfolio of Protik Datta — a Full-Stack Software Developer specializing in React, Next.js, TypeScript, Node.js, PostgreSQL, and MongoDB. Explore skills, featured projects, GitHub activity, and services.",
+    "keywords": [
+      "Protik Datta",
+      "protik.dev",
+      "Full-Stack Developer",
+      "Software Engineer",
+      "Web Developer Bangladesh",
+      "React Developer",
+      "Next.js Developer",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Tailwind CSS",
+      "REST API",
+      "Developer Portfolio"
+    ],
+    "email": "protikdatta135@gmail.com",
+    "phone": "+8801841312942",
+    "location": "Dhaka, Bangladesh",
+    "locality": "Dhaka",
+    "country": "BD",
+    "locale": "en_US",
+    "github": "https://github.com/protik-datta",
+    "githubUser": "protik-datta",
+    "themeColorDark": "#191d28",
+    "themeColorLight": "#f4f7fb"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "visible": true
+    },
+    {
+      "id": "skills",
+      "visible": true
+    },
+    {
+      "id": "projects",
+      "visible": true
+    },
+    {
+      "id": "github",
+      "visible": true
+    },
+    {
+      "id": "services",
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "visible": true
+    }
+  ],
+  "navItems": [
+    {
+      "name": "Home",
+      "href": "#hero"
+    },
+    {
+      "name": "About",
+      "href": "#about"
+    },
+    {
+      "name": "Skills",
+      "href": "#skills"
+    },
+    {
+      "name": "Projects",
+      "href": "#projects"
+    },
+    {
+      "name": "GitHub",
+      "href": "#github"
+    },
+    {
+      "name": "Services",
+      "href": "#services"
+    },
+    {
+      "name": "Connect",
+      "href": "#contact"
+    }
+  ],
+  "layout": {
+    "showNavbar": true,
+    "showFooter": true,
+    "copyright": "All rights reserved.",
+    "skipLink": "Skip to main content",
+    "logoHref": "#hero",
+    "backToTopHref": "#hero",
+    "backToTopLabel": "Back to top",
+    "quickLinksLabel": "Quick links",
+    "logoImage": "",
+    "logoLabel": "Home",
+    "primaryNavigationLabel": "Primary navigation",
+    "mobileNavigationLabel": "Mobile navigation",
+    "openMenuLabel": "Open menu",
+    "closeMenuLabel": "Close menu",
+    "lightModeLabel": "Switch to light mode",
+    "darkModeLabel": "Switch to dark mode"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "firstName": "Protik",
+    "lastName": "Datta",
+    "role": "Full-Stack Software Developer",
+    "summary": "I'm a software developer passionate about engineering thoughtful digital experiences. From crafting intuitive interfaces to building scalable backend systems, I turn complex ideas into elegant, high-performance solutions through clean code, modern technologies, and purposeful design.",
+    "primaryCta": {
+      "label": "View My Work",
+      "href": "#projects"
+    },
+    "secondaryCta": {
+      "label": "Get In Touch",
+      "href": "#contact"
+    },
+    "scroll": {
+      "label": "Scroll",
+      "href": "#about"
+    }
+  },
+  "about": {
+    "heading": "Aspiring Software Engineer & Full-Stack Developer",
+    "paragraphs": [
+      "I'm a Computer Science and Engineering student and aspiring Software Engineer passionate about building impactful software solutions. I specialize in full-stack web development, working with JavaScript, TypeScript, React, Next.js, Node.js, PostgreSQL, and MongoDB to create modern, scalable applications.",
+      "Beyond web development, I'm deeply interested in software engineering principles, problem-solving, data structures, and system design. I believe in writing clean, maintainable code and continuously challenging myself to become a better engineer."
+    ],
+    "highlights": [
+      {
+        "title": "Full-Stack Development",
+        "description": "Building responsive, scalable web applications with modern frontend and backend technologies.",
+        "iconKey": "code"
+      },
+      {
+        "title": "UI & User Experience",
+        "description": "Creating intuitive, accessible interfaces with a focus on usability, responsiveness, and visual clarity.",
+        "iconKey": "ux"
+      },
+      {
+        "title": "Software Engineering",
+        "description": "Exploring software architecture, writing maintainable code, and developing solutions to real-world problems.",
+        "iconKey": "engineering"
+      }
+    ],
+    "title": {
+      "prefix": "About",
+      "highlight": "Me",
+      "subtitle": "Building thoughtful, scalable software from clean user interfaces down to reliable backend architecture."
+    },
+    "primaryCta": {
+      "label": "Get In Touch",
+      "href": "#contact"
+    },
+    "secondaryCta": {
+      "label": "Explore Projects",
+      "href": "#projects"
+    },
+    "showAllParagraphs": false
+  },
+  "skills": {
+    "title": {
+      "prefix": "Technical",
+      "highlight": "Skills",
+      "subtitle": "I've gained proficiency in various technologies throughout my journey. Here are the key tools and frameworks I use to build fast, reliable products."
+    },
+    "allLabel": "All",
+    "categories": [
+      {
+        "id": "frontend",
+        "role": "Shape the interface people use.",
+        "title": "Frontend",
+        "icon": "Layout",
+        "skills": [
+          {
+            "name": "React.js",
+            "icon": "SiReact"
+          },
+          {
+            "name": "Next.js",
+            "icon": "SiNextdotjs"
+          },
+          {
+            "name": "TypeScript",
+            "icon": "SiTypescript"
+          },
+          {
+            "name": "JavaScript",
+            "icon": "SiJavascript"
+          },
+          {
+            "name": "Tailwind CSS",
+            "icon": "SiTailwindcss"
+          },
+          {
+            "name": "HTML5",
+            "icon": "SiHtml5"
+          },
+          {
+            "name": "CSS3",
+            "icon": "SiCss"
+          },
+          {
+            "name": "TanStack Query",
+            "icon": "SiReactquery"
+          },
+          {
+            "name": "React Router",
+            "icon": "SiReactrouter"
+          },
+          {
+            "name": "Framer Motion",
+            "icon": "SiFramer"
+          },
+          {
+            "name": "Axios",
+            "icon": "SiAxios"
+          },
+          {
+            "name": "Responsive Design",
+            "icon": "Smartphone"
+          }
+        ],
+        "accentColor": "#e87996"
+      },
+      {
+        "id": "backend",
+        "role": "Handle requests and apply the product’s rules.",
+        "title": "Backend",
+        "icon": "Server",
+        "skills": [
+          {
+            "name": "Node.js",
+            "icon": "SiNodedotjs"
+          },
+          {
+            "name": "Express.js",
+            "icon": "SiExpress"
+          },
+          {
+            "name": "REST APIs",
+            "icon": "Webhook"
+          },
+          {
+            "name": "Socket.IO",
+            "icon": "SiSocketdotio"
+          },
+          {
+            "name": "Auth & Security",
+            "icon": "ShieldCheck"
+          },
+          {
+            "name": "Middleware",
+            "icon": "Waypoints"
+          },
+          {
+            "name": "MVC Architecture",
+            "icon": "Layers"
+          }
+        ],
+        "accentColor": "#43d49e"
+      },
+      {
+        "id": "database",
+        "role": "Store and retrieve the product’s data.",
+        "title": "Database",
+        "icon": "Database",
+        "skills": [
+          {
+            "name": "PostgreSQL",
+            "icon": "SiPostgresql"
+          },
+          {
+            "name": "MongoDB",
+            "icon": "SiMongodb"
+          },
+          {
+            "name": "Redis",
+            "icon": "SiRedis"
+          },
+          {
+            "name": "Prisma ORM",
+            "icon": "SiPrisma"
+          },
+          {
+            "name": "SQL",
+            "icon": "Database"
+          },
+          {
+            "name": "Database Design",
+            "icon": "TableProperties"
+          }
+        ],
+        "accentColor": "#8b8ff8"
+      },
+      {
+        "id": "deployment",
+        "role": "Package and deploy the application.",
+        "title": "Cloud & DevOps",
+        "icon": "Cloud",
+        "skills": [
+          {
+            "name": "Docker",
+            "icon": "SiDocker"
+          },
+          {
+            "name": "Vercel",
+            "icon": "SiVercel"
+          },
+          {
+            "name": "Render",
+            "icon": "SiRender"
+          },
+          {
+            "name": "Netlify",
+            "icon": "SiNetlify"
+          },
+          {
+            "name": "Railway",
+            "icon": "SiRailway"
+          },
+          {
+            "name": "Linux",
+            "icon": "SiLinux"
+          }
+        ],
+        "accentColor": "#5b9bff"
+      },
+      {
+        "id": "programming",
+        "role": "Express the product’s logic in code.",
+        "title": "Languages",
+        "icon": "Code2",
+        "skills": [
+          {
+            "name": "JavaScript",
+            "icon": "SiJavascript"
+          },
+          {
+            "name": "TypeScript",
+            "icon": "SiTypescript"
+          },
+          {
+            "name": "Java",
+            "icon": "FaJava"
+          },
+          {
+            "name": "C",
+            "icon": "SiC"
+          },
+          {
+            "name": "C++",
+            "icon": "SiCplusplus"
+          }
+        ],
+        "accentColor": "#38bdf8"
+      },
+      {
+        "id": "ai",
+        "role": "Connect the product to AI services.",
+        "title": "AI & Integrations",
+        "icon": "BrainCircuit",
+        "skills": [
+          {
+            "name": "Gemini API",
+            "icon": "SiGooglegemini"
+          },
+          {
+            "name": "Groq API",
+            "icon": "Zap"
+          },
+          {
+            "name": "OpenRouter API",
+            "icon": "SiOpenrouter"
+          },
+          {
+            "name": "Hugging Face",
+            "icon": "SiHuggingface"
+          },
+          {
+            "name": "AI Apps",
+            "icon": "BrainCircuit"
+          }
+        ],
+        "accentColor": "#a78bfa"
+      },
+      {
+        "id": "engineering",
+        "role": "Organize the code and solve technical problems.",
+        "title": "Engineering",
+        "icon": "Cpu",
+        "skills": [
+          {
+            "name": "OOP",
+            "icon": "Boxes"
+          },
+          {
+            "name": "DSA",
+            "icon": "Binary"
+          },
+          {
+            "name": "Problem Solving",
+            "icon": "Puzzle"
+          },
+          {
+            "name": "Architecture",
+            "icon": "Building2"
+          },
+          {
+            "name": "Systems in C",
+            "icon": "Cpu"
+          },
+          {
+            "name": "Cryptography",
+            "icon": "KeyRound"
+          }
+        ],
+        "accentColor": "#2dd4bf"
+      },
+      {
+        "id": "tools",
+        "role": "Track changes, test APIs and deliver assets.",
+        "title": "Tools",
+        "icon": "Wrench",
+        "skills": [
+          {
+            "name": "Git",
+            "icon": "SiGit"
+          },
+          {
+            "name": "GitHub",
+            "icon": "SiGithub"
+          },
+          {
+            "name": "VS Code",
+            "icon": "VscVscode"
+          },
+          {
+            "name": "Postman",
+            "icon": "SiPostman"
+          },
+          {
+            "name": "Cloudinary",
+            "icon": "SiCloudinary"
+          }
+        ],
+        "accentColor": "#f0b35e"
+      }
+    ]
+  },
+  "projects": {
+    "title": {
+      "prefix": "Featured",
+      "highlight": "Projects",
+      "subtitle": ""
+    },
+    "items": [
+      {
+        "id": 1,
+        "slug": "veilcrypt",
+        "title": "VeilCrypt",
+        "description": "Encrypt a file on the web or keep it on your machine with the command line.",
+        "image": "/projects/veilcrypt/home.png",
+        "mobileImage": "/projects/veilcrypt/mobile.png",
+        "imageAlt": "VeilCrypt homepage with the Encrypt action and links to the file tools",
+        "tags": [
+          "C",
+          "OpenSSL",
+          "Node.js",
+          "Express",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite"
+        ],
+        "demoUrl": "https://www.veilcrypt.me/",
+        "demoStatus": "",
+        "githubUrl": "https://github.com/protik-datta/veilcrypt",
+        "problem": "Where should a private file be processed?",
+        "context": "The web app sends the file and password to the server. For a file that needs to stay on your machine, the command-line tool runs the same C engine locally.",
+        "features": [
+          {
+            "title": "Seal a file",
+            "description": "Drop in a file and enter a password. The server encrypts it with AES-256-GCM and returns a .veil download.",
+            "image": "/projects/veilcrypt/app.png",
+            "imageAlt": "Encrypt a File form with the upload area and password field"
+          },
+          {
+            "title": "Open it again",
+            "description": "Choose the .veil file and enter the same password to recover the original file.",
+            "image": "/projects/veilcrypt/decrypt.png",
+            "imageAlt": "Decrypt a File form for opening a .veil file"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Choose",
+            "description": "Select a file and set a password."
+          },
+          {
+            "title": "Seal",
+            "description": "The C engine encrypts the file and produces a .veil archive."
+          },
+          {
+            "title": "Restore",
+            "description": "Decrypt the archive with the original password."
+          }
+        ],
+        "signature": "envelope",
+        "sample": "notes.txt",
+        "sampleValues": [],
+        "style": {
+          "titleStyle": "monumental",
+          "revealStyle": "overlap",
+          "problemStyle": "editorial",
+          "featureStyle": "zoom",
+          "flowStyle": "path",
+          "finaleStyle": "constellation",
+          "motion": "glide",
+          "layout": "wide",
+          "accent": "halo"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      },
+      {
+        "id": 2,
+        "slug": "ai-saas",
+        "title": "AI SaaS",
+        "description": "Turn one outreach brief into three ways to start a conversation.",
+        "image": "/projects/ai-saas/home.png",
+        "mobileImage": "/projects/ai-saas/mobile.png",
+        "imageAlt": "AI SaaS homepage and tool navigation",
+        "tags": [
+          "React",
+          "Node.js",
+          "Gemini",
+          "Express",
+          "Vite"
+        ],
+        "demoUrl": "https://ai-saas-six-topaz.vercel.app/",
+        "demoStatus": "",
+        "githubUrl": "https://github.com/protik-datta/ai-saas",
+        "problem": "How should the first line sound?",
+        "context": "The offer stays the same. The way you introduce it changes with the reader. The cold email writer lets you switch between three versions without rewriting the brief.",
+        "features": [
+          {
+            "title": "Start with the task",
+            "description": "Choose a writing tool for the job. The catalog includes cold emails, business ideas and video scripts.",
+            "image": "/projects/ai-saas/tools.png",
+            "imageAlt": "AI SaaS writing tools catalog"
+          },
+          {
+            "title": "Compare the drafts",
+            "description": "Describe your prospect and offer. Switch between tones, then copy the subject and body together.",
+            "image": "/projects/ai-saas/steps.png",
+            "imageAlt": "The three-step writing workflow on the AI SaaS homepage"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Brief",
+            "description": "Enter a prospect and an offer."
+          },
+          {
+            "title": "Draft",
+            "description": "Gemini generates direct, conversational and formal variants."
+          },
+          {
+            "title": "Choose",
+            "description": "Switch tones and copy the email you prefer."
+          }
+        ],
+        "signature": "tones",
+        "sample": "Design review",
+        "sampleValues": [
+          "Direct",
+          "Review the design today.",
+          "Conversational",
+          "Time for a quick review?",
+          "Formal",
+          "May I request a review?"
+        ],
+        "style": {
+          "titleStyle": "split",
+          "revealStyle": "floating",
+          "problemStyle": "comparison",
+          "featureStyle": "layers",
+          "flowStyle": "branches",
+          "finaleStyle": "credits",
+          "motion": "rise",
+          "layout": "inset",
+          "accent": "haze"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      },
+      {
+        "id": 3,
+        "slug": "bytepress",
+        "title": "BytePress",
+        "description": "From 5,651 bytes to 251. Then back to the original file.",
+        "image": "/projects/bytepress/home.png",
+        "mobileImage": "/projects/bytepress/mobile.png",
+        "imageAlt": "BytePress compression playground running locally at quality 5",
+        "tags": [
+          "C",
+          "Brotli",
+          "TypeScript",
+          "React",
+          "Express",
+          "Node.js"
+        ],
+        "demoUrl": "",
+        "demoStatus": "Live demo coming soon",
+        "githubUrl": "https://github.com/protik-datta/bytepress",
+        "problem": "What if compression makes a file bigger?",
+        "context": "BytePress checks the size of each compressed payload. If Brotli makes it larger, the engine stores the original bytes instead. The .bp archive also carries the information needed to unpack it.",
+        "features": [
+          {
+            "title": "Pack the sample",
+            "description": "At quality 5, the playground compressed a 5,651-byte text file into a 251-byte .bp archive. This measurement includes the archive header.",
+            "image": "/projects/bytepress/compress.png",
+            "imageAlt": "Local BytePress playground showing the measured compression result"
+          },
+          {
+            "title": "Check the return trip",
+            "description": "The web app wraps the extracted file in a ZIP. Inside it, sample.txt matched the original byte for byte.",
+            "image": "/projects/bytepress/decompress.png",
+            "imageAlt": "BytePress showing the ZIP download after extracting sample.bp"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Select",
+            "description": "A text file with 120 numbered lines."
+          },
+          {
+            "title": "Compress",
+            "description": "The .bp download measured 251 bytes."
+          },
+          {
+            "title": "Extract",
+            "description": "All 5,651 bytes matched the input."
+          }
+        ],
+        "signature": "bytes",
+        "sample": "sample.txt",
+        "sampleValues": [
+          "5651",
+          "251"
+        ],
+        "style": {
+          "titleStyle": "staggered",
+          "revealStyle": "immersive",
+          "problemStyle": "statement",
+          "featureStyle": "closeups",
+          "flowStyle": "steps",
+          "finaleStyle": "takeover",
+          "motion": "focus",
+          "layout": "wide",
+          "accent": "line"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      },
+      {
+        "id": 4,
+        "slug": "resume-analyzer",
+        "title": "Resume Analyzer",
+        "description": "Read a résumé against the job it’s meant for.",
+        "image": "/projects/resume-analyzer/home.png",
+        "mobileImage": "/projects/resume-analyzer/mobile.png",
+        "imageAlt": "Resume Analyzer overview of ATS compatibility, job fit and improvement suggestions",
+        "tags": [
+          "React",
+          "Express",
+          "MongoDB",
+          "Node.js",
+          "React PDF"
+        ],
+        "demoUrl": "https://resume-analyzer-nine-eosin.vercel.app/",
+        "demoStatus": "",
+        "githubUrl": "https://github.com/protik-datta/resume-analyzer",
+        "problem": "Which part of the résumé needs work?",
+        "context": "An overall score can’t tell you which sentence to change. The report separates compatibility, section feedback and suggested edits so a candidate can decide what to revise.",
+        "features": [
+          {
+            "title": "Give the review context",
+            "description": "Upload a PDF and supply the target role, industry and job description. The server extracts the résumé text for analysis.",
+            "image": "/projects/resume-analyzer/steps.png",
+            "imageAlt": "Resume Analyzer’s public guide to the review process"
+          },
+          {
+            "title": "Return to a report",
+            "description": "Sign in to reopen past analyses. Each report includes overall and ATS scores, a section breakdown and a PDF download.",
+            "image": "/projects/resume-analyzer/login.png",
+            "imageAlt": "Resume Analyzer sign-in screen for accessing analyses"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Read",
+            "description": "Extract the résumé text from a PDF."
+          },
+          {
+            "title": "Compare",
+            "description": "Review the résumé against the job description."
+          },
+          {
+            "title": "Revise",
+            "description": "Use strengths and suggestions to plan edits."
+          }
+        ],
+        "signature": "report",
+        "sample": "Résumé.pdf",
+        "sampleValues": [
+          "Scores",
+          "Overall & ATS",
+          "Strength",
+          "Clear role titles",
+          "Improvement",
+          "Name the tools"
+        ],
+        "style": {
+          "titleStyle": "monumental",
+          "revealStyle": "floating",
+          "problemStyle": "editorial",
+          "featureStyle": "closeups",
+          "flowStyle": "path",
+          "finaleStyle": "credits",
+          "motion": "focus",
+          "layout": "reverse",
+          "accent": "haze"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      },
+      {
+        "id": 5,
+        "slug": "grocery",
+        "title": "Grocery",
+        "description": "Follow two items from the shelf to the final delivery total.",
+        "image": "/projects/grocery/home.png",
+        "mobileImage": "/projects/grocery/mobile.png",
+        "imageAlt": "Grocery storefront with shopping and category navigation",
+        "tags": [
+          "React",
+          "Zustand",
+          "Tailwind CSS",
+          "Axios",
+          "Vite"
+        ],
+        "demoUrl": "https://grocery-jet-five.vercel.app/",
+        "demoStatus": "",
+        "githubUrl": "https://github.com/protik-datta/grocery",
+        "problem": "What will the basket actually cost?",
+        "context": "A shelf price covers one pack. The basket has to count every pack, add delivery and keep the total current when a shopper changes their mind.",
+        "features": [
+          {
+            "title": "Find the right pack",
+            "description": "Filter the catalog by category or price. Each product shows the pack size beside its price.",
+            "image": "/projects/grocery/products.png",
+            "imageAlt": "Grocery catalog showing category filters and prices per pack"
+          },
+          {
+            "title": "See the total change",
+            "description": "A pack of paneer and a bag of potatoes came to ৳120 in the sample cart. Delivery added ৳70, bringing the total to ৳190.",
+            "image": "/projects/grocery/cart.png",
+            "imageAlt": "Live cart with paneer, potatoes, subtotal and delivery charge"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Choose",
+            "description": "Paneer, 200 g at ৳85."
+          },
+          {
+            "title": "Add",
+            "description": "Potatoes, 500 g at ৳35. Subtotal ৳120."
+          },
+          {
+            "title": "Review",
+            "description": "With ৳70 delivery, the basket totals ৳190."
+          }
+        ],
+        "signature": "basket",
+        "sample": "Two-item basket",
+        "sampleValues": [
+          "Paneer",
+          "85",
+          "Potato",
+          "35",
+          "70",
+          "৳"
+        ],
+        "style": {
+          "titleStyle": "split",
+          "revealStyle": "overlap",
+          "problemStyle": "statement",
+          "featureStyle": "zoom",
+          "flowStyle": "steps",
+          "finaleStyle": "constellation",
+          "motion": "rise",
+          "layout": "wide",
+          "accent": "halo"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      },
+      {
+        "id": 6,
+        "slug": "shuto",
+        "title": "Shuto",
+        "description": "Narrow a collection by size and colour. Keep the selection in the link.",
+        "image": "/projects/shuto/home.png",
+        "mobileImage": "/projects/shuto/mobile.png",
+        "imageAlt": "Shuto storefront showing the women’s and men’s collections",
+        "tags": [
+          "React",
+          "React Router",
+          "Tailwind CSS",
+          "Vite"
+        ],
+        "demoUrl": "https://shutobd.vercel.app/",
+        "demoStatus": "",
+        "githubUrl": "https://github.com/protik-datta/shuto",
+        "problem": "Can I share exactly what I found?",
+        "context": "A collection link alone loses the details of a search. Shuto puts selected filters in the URL, so reopening a link restores the same choices.",
+        "features": [
+          {
+            "title": "Start with fit",
+            "description": "Choose M in New Arrivals. The product grid keeps pieces offered in that size, and a removable filter shows the selection.",
+            "image": "/projects/shuto/size.png",
+            "imageAlt": "New Arrivals with size M selected and nine products"
+          },
+          {
+            "title": "Refine the palette",
+            "description": "Add Black and the grid narrows again. Both selections stay visible. Remove one to widen the search.",
+            "image": "/projects/shuto/colour.png",
+            "imageAlt": "New Arrivals filtered by size M and Black, showing five products"
+          }
+        ],
+        "flow": [
+          {
+            "title": "Browse",
+            "description": "The sample collection starts with 11 pieces."
+          },
+          {
+            "title": "Choose M",
+            "description": "Nine pieces list size M."
+          },
+          {
+            "title": "Add Black",
+            "description": "Five of those pieces also list Black."
+          }
+        ],
+        "signature": "wardrobe",
+        "sample": "New Arrivals",
+        "sampleValues": [
+          "New Arrivals",
+          "Size M",
+          "Black"
+        ],
+        "style": {
+          "titleStyle": "staggered",
+          "revealStyle": "overlap",
+          "problemStyle": "comparison",
+          "featureStyle": "layers",
+          "flowStyle": "path",
+          "finaleStyle": "takeover",
+          "motion": "glide",
+          "layout": "inset",
+          "accent": "line"
+        },
+        "visible": true,
+        "scenes": [
+          {
+            "id": "reveal",
+            "visible": true
+          },
+          {
+            "id": "problem",
+            "visible": true
+          },
+          {
+            "id": "features",
+            "visible": true
+          },
+          {
+            "id": "flow",
+            "visible": true
+          }
+        ],
+        "seo": {
+          "title": "",
+          "description": "",
+          "canonical": "",
+          "openGraphTitle": "",
+          "openGraphDescription": "",
+          "twitterTitle": "",
+          "twitterDescription": "",
+          "image": "",
+          "imageAlt": "",
+          "indexing": "inherit"
+        }
+      }
+    ],
+    "githubLabel": "Check My GitHub",
+    "demoLabel": "Live Demo",
+    "sourceLabel": "Source",
+    "labels": {
+      "open": "Explore project",
+      "back": "All projects",
+      "preview": "Interface",
+      "problem": "The problem",
+      "features": "Features",
+      "flow": "How it works",
+      "stack": "Built with",
+      "next": "Next project",
+      "sample": "Sample",
+      "viewAll": "View all projects",
+      "index": "The Index",
+      "more": "More",
+      "filter": "Filter projects by category"
+    },
+    "homeLimit": 6,
+    "indexHref": "/projects",
+    "backHref": "/#projects",
+    "indexSeo": {
+      "title": "",
+      "description": "",
+      "canonical": "",
+      "openGraphTitle": "",
+      "openGraphDescription": "",
+      "twitterTitle": "",
+      "twitterDescription": "",
+      "image": "",
+      "imageAlt": "",
+      "indexing": "inherit"
+    },
+    "illustrations": {
+      "wardrobe": [
+        {
+          "shape": "polo",
+          "accessory": false,
+          "selected": true
+        },
+        {
+          "shape": "dress",
+          "accessory": false,
+          "selected": false
+        },
+        {
+          "shape": "jacket",
+          "accessory": false,
+          "selected": true
+        },
+        {
+          "shape": "jacket",
+          "accessory": false,
+          "selected": false
+        },
+        {
+          "shape": "polo",
+          "accessory": false,
+          "selected": false
+        },
+        {
+          "shape": "jacket",
+          "accessory": false,
+          "selected": true
+        },
+        {
+          "shape": "jacket",
+          "accessory": false,
+          "selected": true
+        },
+        {
+          "shape": "tee",
+          "accessory": false,
+          "selected": true
+        },
+        {
+          "shape": "tee",
+          "accessory": false,
+          "selected": false
+        },
+        {
+          "shape": "beanie",
+          "accessory": true,
+          "selected": false
+        },
+        {
+          "shape": "hat",
+          "accessory": true,
+          "selected": false
+        }
+      ],
+      "byteUnit": "B",
+      "archiveExtension": ".bp"
+    }
+  },
+  "github": {
+    "title": {
+      "prefix": "GitHub &",
+      "highlight": "Open Source",
+      "subtitle": "Live snapshot of my public repositories, recent commits, language focus, and contribution activity."
+    },
+    "loading": "Loading live GitHub repositories and contribution activity...",
+    "featuredLabel": "Featured Repositories",
+    "allLabel": "View all repositories",
+    "profileLabel": "View Profile",
+    "repositoriesLabel": "public repositories",
+    "starsLabel": "stars",
+    "contributionLabel": "contributions in the last year",
+    "unavailable": "The contribution graph could not be loaded right now.",
+    "fallbackLink": "See it on GitHub.",
+    "updatedLabel": "Updated",
+    "featuredRepos": [
+      "veilcrypt",
+      "bytepress",
+      "ai-saas",
+      "learn-java",
+      "resume-analyzer",
+      "thikana"
+    ],
+    "avatar": "",
+    "live": true,
+    "noDescription": "No description provided.",
+    "manual": {
+      "showStats": false,
+      "repositoryCount": 0,
+      "starCount": 0,
+      "repositories": [],
+      "contributionTotal": 0,
+      "contributions": []
+    },
+    "showSubtitle": false,
+    "showFallback": false,
+    "allHref": "",
+    "liveCopy": {
+      "chapterNumber": "06",
+      "chapterTitle": "The Living Thread",
+      "featured": "Featured repository",
+      "contributions": "Contributions",
+      "contributionSingular": "contribution",
+      "contributionPlural": "contributions",
+      "repositories": "Public repos",
+      "stars": "Stars",
+      "lastUpdated": "Last updated",
+      "timeZone": "UTC",
+      "less": "Less",
+      "more": "More",
+      "languageTitle": "Primary language",
+      "languageOther": "Other",
+      "languageUnit": "repos",
+      "languageAccessibleUnit": "repositories",
+      "languageRatio": "of",
+      "weekly": "Weekly contributions",
+      "periodFrom": "from",
+      "weekHelp": "Use the arrow keys to explore weeks, Home or End to jump, and Tab to visit a featured repository.",
+      "monday": "Mon",
+      "wednesday": "Wed",
+      "friday": "Fri"
+    }
+  },
+  "services": {
+    "title": {
+      "prefix": "My",
+      "highlight": "Services",
+      "subtitle": "I am an individual developer, so you discuss your project directly with the person building it."
+    },
+    "items": [
+      {
+        "title": "Full-Stack Web Development",
+        "offer": "Frontend, API and database built as one product.",
+        "solves": "No need to coordinate separate people for each layer.",
+        "receives": "A working application and its source code.",
+        "tech": [
+          "React",
+          "Node.js",
+          "MongoDB"
+        ],
+        "iconKey": "layers"
+      },
+      {
+        "title": "Business Website Development",
+        "offer": "A fast, responsive website for your business.",
+        "solves": "Customers cannot find or trust a business with no clear online presence.",
+        "receives": "Responsive pages, contact options and deployment help.",
+        "tech": [
+          "React",
+          "Next.js",
+          "Tailwind CSS"
+        ],
+        "iconKey": "briefcase"
+      },
+      {
+        "title": "E-commerce Development",
+        "offer": "Product catalogue, ordering flow and order management.",
+        "solves": "Taking orders by chat alone is slow and easy to lose track of.",
+        "receives": "A storefront and an admin view for orders.",
+        "tech": [
+          "React",
+          "Express",
+          "MongoDB"
+        ],
+        "iconKey": "cart"
+      },
+      {
+        "title": "Custom Web Application Development",
+        "offer": "Dashboards and tools shaped around your workflow.",
+        "solves": "Spreadsheets and manual steps that no longer scale.",
+        "receives": "An application built to the agreed scope.",
+        "tech": [
+          "TypeScript",
+          "React",
+          "Node.js"
+        ],
+        "iconKey": "app"
+      },
+      {
+        "title": "REST API Development",
+        "offer": "Clear, validated endpoints for web or mobile clients.",
+        "solves": "Inconsistent data and unclear integrations.",
+        "receives": "API source code and endpoint documentation.",
+        "tech": [
+          "Express",
+          "Zod",
+          "JWT"
+        ],
+        "iconKey": "plug"
+      },
+      {
+        "title": "Backend Development",
+        "offer": "Authentication, data models and integrations.",
+        "solves": "A frontend that needs reliable data and accounts behind it.",
+        "receives": "A backend with setup instructions.",
+        "tech": [
+          "Node.js",
+          "MongoDB",
+          "Redis"
+        ],
+        "iconKey": "server"
+      },
+      {
+        "title": "Website Optimization",
+        "offer": "Review and improve loading speed and mobile behaviour.",
+        "solves": "Slow pages that lose visitors.",
+        "receives": "The changes made and a short summary of findings.",
+        "tech": [
+          "Lighthouse",
+          "React",
+          "Next.js"
+        ],
+        "iconKey": "gauge"
+      }
+    ],
+    "solvesLabel": "Problem",
+    "stackLabel": "Stack",
+    "receivesLabel": "What you get",
+    "cta": {
+      "label": "Discuss",
+      "href": "#contact"
+    }
+  },
+  "contact": {
+    "title": {
+      "prefix": "Get In",
+      "highlight": "Touch",
+      "subtitle": "Have a project in mind or want to collaborate? Feel free to reach out. I'm always open to discussing new opportunities."
+    },
+    "infoLabel": "Contact Information",
+    "copyLabel": "Copy email",
+    "copiedLabel": "Email copied",
+    "copyError": "Select the email address to copy it manually.",
+    "socialsLabel": "Connect With Me",
+    "channels": [
+      {
+        "iconKey": "mail",
+        "label": "Email",
+        "value": "protikdatta135@gmail.com",
+        "href": "mailto:protikdatta135@gmail.com"
+      },
+      {
+        "iconKey": "phone",
+        "label": "Phone",
+        "value": "+8801841312942",
+        "href": "tel:+8801841312942"
+      },
+      {
+        "iconKey": "location",
+        "label": "Location",
+        "value": "Dhaka, Bangladesh",
+        "href": ""
+      }
+    ],
+    "socials": [
+      {
+        "iconKey": "github",
+        "label": "GitHub",
+        "href": "https://github.com/protik-datta"
+      },
+      {
+        "iconKey": "linkedin",
+        "label": "LinkedIn",
+        "href": "#"
+      },
+      {
+        "iconKey": "twitter",
+        "label": "Twitter / X",
+        "href": "#"
+      },
+      {
+        "iconKey": "instagram",
+        "label": "Instagram",
+        "href": "#"
+      }
+    ],
+    "form": {
+      "title": "Send a Message",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Protik Datta",
+      "emailLabel": "Your Email",
+      "emailPlaceholder": "you@example.com",
+      "messageLabel": "Your Message",
+      "messagePlaceholder": "Hello, I'd like to discuss a project...",
+      "serviceLabel": "Service (optional)",
+      "servicePlaceholder": "Choose a service",
+      "nameError": "Enter your name.",
+      "emailError": "Enter a valid email address.",
+      "messageError": "Write a message.",
+      "rateLimitError": "Too many attempts. Please try again in 15 minutes.",
+      "submitLabel": "Send Message",
+      "submittingLabel": "Sending...",
+      "successTitle": "Message sent!",
+      "successMessage": "Thank you for reaching out. I'll get back to you soon.",
+      "errorTitle": "Message could not be sent",
+      "errorMessage": "Please try again.",
+      "websiteLabel": "Website"
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "prefix": "Page",
+    "highlight": "Not Found",
+    "message": "This page drifted away. It may have been moved, or the URL might be incorrect.",
+    "home": {
+      "label": "Back to Home",
+      "href": "/"
+    },
+    "projects": {
+      "label": "View Projects",
+      "href": "/#projects"
+    }
+  },
+  "theme": {
+    "light": {
+      "background": "216 33% 97%",
+      "section-alt": "218 32% 94%",
+      "foreground": "222 36% 12%",
+      "card": "0 0% 100%",
+      "card-hover": "216 33% 99%",
+      "chip": "217 28% 95%",
+      "chip-border": "217 22% 86%",
+      "primary": "160 84% 34%",
+      "primary-foreground": "0 0% 100%",
+      "accent": "217 91% 52%",
+      "accent-foreground": "0 0% 100%",
+      "secondary": "217 28% 92%",
+      "secondary-foreground": "222 30% 20%",
+      "muted": "217 28% 93%",
+      "muted-foreground": "218 16% 40%",
+      "border": "217 24% 86%",
+      "input": "217 24% 82%",
+      "ring": "160 84% 34%",
+      "destructive": "0 72% 51%",
+      "destructive-foreground": "0 0% 100%"
+    },
+    "dark": {
+      "background": "224 23% 13%",
+      "section-alt": "224 23% 11.5%",
+      "foreground": "210 40% 96%",
+      "card": "224 23% 16%",
+      "card-hover": "224 23% 18.5%",
+      "chip": "222 23% 20%",
+      "chip-border": "221 22% 26%",
+      "primary": "158 63% 55%",
+      "primary-foreground": "199 42% 7%",
+      "accent": "217 100% 68%",
+      "accent-foreground": "217 49% 8%",
+      "secondary": "224 23% 19%",
+      "secondary-foreground": "215 28% 87%",
+      "muted": "222 22% 19%",
+      "muted-foreground": "217 19% 67%",
+      "border": "222 22% 23%",
+      "input": "221 22% 26%",
+      "ring": "158 63% 55%",
+      "destructive": "0 91% 71%",
+      "destructive-foreground": "0 51% 8%"
+    },
+    "accents": {
+      "emerald": "#43d49e",
+      "blue": "#5b9bff",
+      "pink": "#e87996",
+      "violet": "#8b8ff8",
+      "sky": "#38bdf8",
+      "teal": "#2dd4bf",
+      "amber": "#f0b35e"
+    },
+    "details": {
+      "skillBoard": "hsl(224 18% 12%)",
+      "skillNode": "#ffffff",
+      "storyShadow": "rgb(0 0 0 / 0.44)",
+      "storyDeviceBorder": "#19202c",
+      "threadLowBase": "#002054",
+      "threadMidBase": "#0044a7",
+      "threadGlow": "#12172250",
+      "threadLightLow": "#abcdfd",
+      "threadLightMid": "#6ba4f7",
+      "threadLightHigh": "#0047b8",
+      "threadFocusInner": "#5b9bff22",
+      "threadFocusRing": "#5b9bff77",
+      "threadFocusOuter": "#5b9bff14",
+      "threadShadow": "#00000033",
+      "threadLanguageThird": "#5575a3",
+      "threadLanguageOther": "#354053",
+      "threadTick": "#525d6f",
+      "threadGuide": "#ffffff",
+      "envelopeFaceEdge": "#143675",
+      "envelopeFoldLight": "#437ff3",
+      "envelopeFoldDark": "#112d65",
+      "envelopeBack": "#102654",
+      "envelopeRim": "#9ec6ff",
+      "envelopePaper": "#e8f2ff",
+      "envelopePaperFold": "#a9caff",
+      "envelopeFilename": "#132542",
+      "envelopePaperLines": "#91acd1",
+      "envelopeSeam": "#b5d6ff",
+      "envelopeFrontRim": "#92bdff",
+      "envelopeSeal": "#0c1a36",
+      "envelopeSealRim": "#adceff",
+      "envelopeSealText": "#ffffff",
+      "wardrobeTile": "#172338",
+      "wardrobeTileBorder": "#324462",
+      "wardrobeOutline": "#9abffb",
+      "wardrobeSelected": "#0a101b",
+      "wardrobeGarment": "#294c80",
+      "reportPage": "#e5eeff",
+      "reportInitials": "#0d224d",
+      "reportHeading": "#275dae",
+      "reportLines": "#95afd1",
+      "tonesBrief": "#102043",
+      "tonesLetter": "#101b30",
+      "tonesLetterBorder": "#3a5278",
+      "tonesText": "#ffffff",
+      "basketTicket": "#e0ebff",
+      "basketTicketLine": "#94b8fd",
+      "basketTicketTitle": "#102048",
+      "basketTicketPrice": "#284384",
+      "basketBody": "#163976",
+      "basketContents": "#ffffff",
+      "paperBase": "#000000",
+      "threadHighlightBase": "#ffffff"
+    }
+  },
+  "seo": {
+    "canonical": "/",
+    "category": "technology",
+    "language": "en",
+    "index": true,
+    "follow": true,
+    "openGraphTitle": "",
+    "openGraphDescription": "",
+    "twitterTitle": "",
+    "twitterDescription": "",
+    "image": "",
+    "imageAlt": "",
+    "googleVerification": "",
+    "notFoundTitle": "Page Not Found",
+    "notFoundDescription": "The page you are looking for does not exist.",
+    "breadcrumb": "Home",
+    "projectListName": "Featured Software Projects",
+    "serviceCatalogName": "Software Development Services",
+    "icon": "",
+    "appleIcon": "/loop-180.png",
+    "manifest": {
+      "startUrl": "/",
+      "display": "standalone",
+      "categories": [
+        "technology",
+        "portfolio",
+        "developer"
+      ],
+      "icon192": "/loop-192.png",
+      "icon512": "/loop-512.png"
+    },
+    "crawlers": {
+      "userAgent": "*",
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/api/",
+        "/admin/"
+      ],
+      "maxVideoPreview": -1,
+      "maxImagePreview": "large",
+      "maxSnippet": -1
+    },
+    "sitemap": {
+      "changeFrequency": "weekly",
+      "priority": 1
+    },
+    "formatDetection": {
+      "email": false,
+      "address": false,
+      "telephone": false
+    },
+    "openGraphType": "website",
+    "twitterCard": "summary_large_image",
+    "serviceArea": "Worldwide"
+  }
+}

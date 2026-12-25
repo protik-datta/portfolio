@@ -1,0 +1,480 @@
+.skills {
+  --ink: hsl(var(--accent));
+  --paper: color-mix(in srgb, hsl(var(--background)), hsl(var(--card)) 60%);
+  --glow: hsl(var(--accent) / 0.16);
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  background: linear-gradient(
+    transparent,
+    var(--paper) 8%,
+    var(--paper) 92%,
+    transparent
+  );
+  overflow-wrap: anywhere;
+}
+
+:global(.dark) .skills {
+  --paper: color-mix(in srgb, hsl(var(--background)) 44%, var(--portfolio-paper-base, #000000));
+}
+
+.stage {
+  padding: 4rem var(--gutter);
+  background: radial-gradient(
+    ellipse 55% 38% at 50% 50%,
+    hsl(var(--accent) / 0.07),
+    transparent
+  );
+}
+
+.intro {
+  text-align: center;
+  text-wrap: balance;
+}
+.intro h2 {
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  font-weight: 650;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+.intro h2 span {
+  color: var(--ink);
+}
+.intro p,
+.copy p {
+  line-height: 1.55;
+  color: hsl(var(--muted-foreground));
+  letter-spacing: -0.012em;
+}
+.intro p {
+  max-width: 42rem;
+  font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+  margin: 1rem auto 0;
+}
+
+.system {
+  max-width: 44rem;
+  margin: clamp(3rem, 6svh, 5rem) auto 0;
+  --gap: 2.75rem;
+}
+
+.layer {
+  position: relative;
+  padding: 0 0 var(--gap) 1.625rem;
+  margin-left: 0.5rem;
+}
+
+.layer:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset: 0.75rem auto -0.75rem 0;
+  width: 1px;
+  background: hsl(var(--accent) / 0.5);
+  transform-origin: top;
+}
+.wire {
+  display: none;
+}
+.junction {
+  position: absolute;
+  top: 0.75rem;
+  left: 0;
+  margin: -0.3125rem;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow:
+    0 0 0 5px var(--glow),
+    0 0 18px var(--ink);
+}
+
+.copy h3 {
+  font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+.copy p {
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+  text-wrap: balance;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  row-gap: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.skill {
+  min-width: 0;
+  cursor: default;
+  outline: none;
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  width: 2.875rem;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border: 1px solid hsl(var(--foreground) / 0.1);
+  border-radius: 28%;
+  color: var(--ink);
+  background: var(--portfolio-skill-board);
+}
+
+.mark img,
+.mark svg {
+  width: 58%;
+  height: 58%;
+  object-fit: contain;
+}
+
+.mark img[src$="/axios.svg"] {
+  filter: invert(1);
+}
+
+.name {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin: 0.45rem 0.125rem 0;
+}
+
+.skill:is(:hover, :focus) .mark {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 22px var(--glow);
+}
+.layer:has(.skill:is(:hover, :focus)) h3 {
+  color: var(--ink);
+}
+.layer:has(.skill:is(:hover, :focus))::before,
+.layer:has(+ .layer .skill:is(:hover, :focus))::before {
+  background: var(--ink);
+  box-shadow: 0 0 9px var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) and (width < 68rem) {
+  @supports (animation-timeline: view()) {
+    .layer::before,
+    .copy,
+    .mark {
+      animation: appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 13%;
+    }
+    .layer::before {
+      animation-name: extend;
+      animation-range-end: cover 68%;
+    }
+    .mark {
+      animation-range-end: cover calc(10% + mod(var(--slot), 3) * 2%);
+    }
+    .skill:focus .mark {
+      animation: none;
+    }
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+@keyframes extend {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+/* Two connected rows. The return path follows DOM order from right to left. */
+@media (width >= 68rem) {
+  .skills[data-circuit="true"] {
+    --tile: clamp(2.125rem, 3vw, 2.875rem);
+    --pitch: calc(var(--tile) + 0.375rem);
+
+    & .system {
+      max-width: 84rem;
+      width: 94%;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      row-gap: var(--gap);
+      text-align: center;
+    }
+    & .layer {
+      --direction: 1;
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+      padding: 1.5rem 0.5rem 0;
+    }
+    & .layer::before {
+      display: none;
+    }
+    & .layer:nth-child(n + 5) {
+      --direction: -1;
+    }
+    & .layer:nth-child(5) {
+      order: 4;
+    }
+    & .layer:nth-child(6) {
+      order: 3;
+    }
+    & .layer:nth-child(7) {
+      order: 2;
+    }
+    & .layer:nth-child(8) {
+      order: 1;
+    }
+    & .wire {
+      display: block;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: calc(100% + var(--gap));
+      overflow: visible;
+      pointer-events: none;
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 0.5;
+    }
+    & .layer:nth-child(n + 5) .wire {
+      transform: scaleX(-1);
+    }
+    & .layer:last-child .wire {
+      transform: scale(-1);
+      transform-origin: center top;
+    }
+    & .wire path:first-child {
+      opacity: 0.24;
+    }
+    & .junction {
+      left: 50%;
+      top: 0;
+    }
+
+    & .copy {
+      order: 1;
+      margin: 1.75rem auto 0;
+      max-width: 17rem;
+    }
+    & .copy p {
+      font-size: clamp(0.875rem, 1.05vw, 0.9375rem);
+    }
+
+    & .grid {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: center;
+      justify-content: center;
+      margin: 0 auto;
+      width: min(100%, var(--pitch) * 6);
+      height: calc(var(--pitch) * 2);
+    }
+    & .skill {
+      flex: 0 0 calc(100% / 6);
+      height: var(--pitch);
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    & .mark {
+      width: min(var(--tile), 90%);
+      pointer-events: auto;
+    }
+    & .name {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 100%;
+      margin: 0.25rem 0 0;
+      line-height: 1.2;
+      color: var(--ink);
+      opacity: 0;
+      pointer-events: none;
+    }
+    & .skill:is(:hover, :focus-visible) .name {
+      opacity: 1;
+    }
+    & .grid:has(:hover) .skill:focus-visible:not(:hover) .name {
+      opacity: 0;
+    }
+
+    & .system:has(.skill:is(:hover, :focus-visible)) {
+      & .layer {
+        opacity: 0.46;
+      }
+      & .layer:has(.skill:is(:hover, :focus-visible)),
+      & .layer:has(+ .layer .skill:is(:hover, :focus-visible)),
+      &:has(.layer:first-child .skill:is(:hover, :focus-visible))
+        .layer:last-child,
+      &:has(.layer:last-child .skill:is(:hover, :focus-visible))
+        .layer:first-child,
+      & .layer:has(.skill:is(:hover, :focus-visible)) + .layer {
+        opacity: 1;
+        & .wire {
+          stroke-width: 0.85;
+        }
+        & .junction {
+          background: var(--portfolio-skill-node);
+        }
+      }
+    }
+  }
+}
+
+/* The sticky stage leaves the document scroll position under native control. */
+@media (width >= 68rem) and (height >= 48rem) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .skills[data-circuit="true"] {
+      view-timeline: --stack block;
+      --nav-clearance: 0px;
+      &::after {
+        content: "";
+        display: block;
+        height: 185svh;
+      }
+      & .stage {
+        position: sticky;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100svh;
+        padding-block: 5rem 1rem;
+      }
+      & .system {
+        margin-inline: 0;
+        align-self: center;
+      }
+      & .layer {
+        --start: calc(var(--step) * 11%);
+      }
+      & .wire path:last-child,
+      & .copy,
+      & .junction,
+      & .mark {
+        animation: appear linear both;
+        animation-timeline: --stack;
+        animation-range: contain var(--start) contain calc(var(--start) + 7%);
+      }
+      & .layer:first-child {
+        --start: -11%;
+      }
+      & .copy,
+      & .junction {
+        animation-name: wake;
+      }
+      & .layer::after {
+        content: "";
+        position: absolute;
+        inset: -2.5rem 0 0;
+        pointer-events: none;
+        border-radius: 50%;
+        background: radial-gradient(
+          ellipse at 50% 33%,
+          var(--glow),
+          transparent 68%
+        );
+        animation: spotlight linear both;
+        animation-timeline: --stack;
+        animation-range: contain var(--start) contain calc(var(--start) + 21%);
+      }
+      & .wire path:last-child {
+        stroke-dasharray: 1;
+        animation-name: draw;
+        animation-range-end: contain calc(var(--start) + 11%);
+      }
+      & .grid {
+        --lift: calc(-1.5rem - var(--pitch));
+      }
+      & .grid:has(:nth-child(7)) .skill {
+        --lift: calc(-1.5rem - 0.5 * var(--pitch));
+      }
+      & .grid .skill:nth-child(n + 7) {
+        --lift: calc(-1.5rem - 1.5 * var(--pitch));
+      }
+      & .mark {
+        --delay: calc(
+          var(--start) + var(--distance) * 0.45% +
+            (var(--slot) - mod(var(--slot), 6)) * 0.25%
+        );
+        animation-name: land;
+        animation-range: contain var(--delay) contain calc(var(--delay) + 7%);
+      }
+      & .system:has(:focus-visible) :is(.wire path, .copy, .junction, .mark) {
+        animation: none;
+      }
+      & .system::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: radial-gradient(
+          ellipse at 50% 58%,
+          var(--glow),
+          transparent 68%
+        );
+        animation: illuminate linear both;
+        animation-timeline: --stack;
+        animation-range: contain 85% contain 94%;
+      }
+    }
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes land {
+  0% {
+    opacity: 0;
+    transform: translate(
+        calc(var(--direction) * var(--distance) * -2rem),
+        var(--lift)
+      )
+      scale(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translate(0, var(--lift)) scale(0.67);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes illuminate {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes wake {
+  from {
+    opacity: 0.42;
+    transform: translateY(0.25rem);
+  }
+}
+@keyframes spotlight {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  35%,
+  60% {
+    opacity: 1;
+  }
+}
